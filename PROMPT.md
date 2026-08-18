@@ -1,6 +1,6 @@
 # Build prompt
 
-Create a single-page, cinematic WebGL experience called **Kage**: a five-chapter night walk through a fictional Kyoto mountain temple. The result should feel like an editorial art book moving through a live 3D world, not a conventional product landing page.
+Create a single-page, cinematic WebGL experience called **RAM**: a five-chapter night walk through a fictional Kyoto mountain temple. The result should feel like an editorial art book moving through a live 3D world, not a conventional product landing page.
 
 ## Experience
 
