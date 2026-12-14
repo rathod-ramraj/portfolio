@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="100%" height="100%">
+  <defs>
+    <!-- Dune Atmospheric Desert Sky Gradient -->
+    <linearGradient id="dune_sky" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#1b1812"/>
+      <stop offset="45%" stop-color="#3c3424"/>
+      <stop offset="78%" stop-color="#69593e"/>
+      <stop offset="100%" stop-color="#534630"/>
+    </linearGradient>
+
+    <!-- Soft Arrakis Sun Haze Behind Silhouette -->
+    <radialGradient id="dune_sun" gradientUnits="userSpaceOnUse" cx="620" cy="360" r="320">
+      <stop offset="0%" stop-color="#a8946d" stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#7a6848" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Left & Bottom Cinematic Dark Vignette -->
+    <linearGradient id="vignette_left" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#040403" stop-opacity="0.92"/>
+      <stop offset="32%" stop-color="#0a0907" stop-opacity="0.72"/>
+      <stop offset="56%" stop-color="#000000" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="vignette_bottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.35"/>
+      <stop offset="12%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#000000" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Protagonist Cape Warm Golden Rim Light -->
+    <linearGradient id="robe_grad" x1="0" y1="0.2" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#8b4d16"/>
+      <stop offset="22%" stop-color="#3a1c0a"/>
+      <stop offset="55%" stop-color="#170d06"/>
+      <stop offset="100%" stop-color="#090604"/>
+    </linearGradient>
+
+    <!-- Dune 'E' Solar Flare -->
+    <radialGradient id="dune_flare_core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="25%" stop-color="#fef08a"/>
+      <stop offset="60%" stop-color="#d97706" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="dune_flare_streak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#fde68a" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="62%" stop-color="#fde68a" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Festive Bottom Banner Gradient -->
+    <linearGradient id="xmas_banner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2c1f"/>
+      <stop offset="100%" stop-color="#0a1e15"/>
+    </linearGradient>
+
+    <!-- Mascot Sphere Shading -->
+    <radialGradient id="mascot_red" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="45%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+
+    <!-- Hero Frame Clip (Top Hero Stage before Bottom Banner) -->
+    <clipPath id="hero_clip">
+      <rect width="1280" height="670"/>
+    </clipPath>
+
+    <clipPath id="banner_clip">
+      <rect x="42" y="684" width="1196" height="116" rx="16"/>
+    </clipPath>
+
+    <clipPath id="active_thumb_clip">
+      <rect x="1074" y="552" width="62" height="96" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base Pure Black Canvas -->
+  <rect width="1280" height="800" fill="#000000"/>
+
+  <!-- ================= HERO STAGE ================= -->
+  <g clip-path="url(#hero_clip)">
+    <!-- Arrakis Golden Desert Atmosphere -->
+    <rect width="1280" height="670" fill="url(#dune_sky)"/>
+    <rect width="1280" height="670" fill="url(#dune_sun)"/>
+
+    <!-- Distant Ornithopter Silhouette Top-Left -->
+    <g transform="translate(330, 38)" opacity="0.28" fill="#4f412b">
+      <ellipse cx="75" cy="70" rx="70" ry="38"/>
+      <rect x="28" y="34" width="96" height="66" rx="28"/>
+      <line x1="-24" y1="100" x2="176" y2="96" stroke="#4f412b" stroke-width="3"/>
+      <line x1="-10" y1="112" x2="164" y2="110" stroke="#4f412b" stroke-width="2"/>
+    </g>
+
+    <!-- Distant Dark Sand Dune Peak -->
+    <path d="M160 660 L440 400 L640 530 L960 660 Z" fill="#1b1610"/>
+    <path d="M290 650 Q445 400 580 515 L630 660 L260 660 Z" fill="#130f0b"/>
+
+    <!-- Swelling Sandstorm Clouds Bottom-Right -->
+    <g opacity="0.55">
+      <ellipse cx="980" cy="540" rx="170" ry="70" fill="#3a3022"/>
+      <ellipse cx="1140" cy="520" rx="190" ry="85" fill="#473b29"/>
+      <ellipse cx="1060" cy="590" rx="240" ry="75" fill="#231c13"/>
+    </g>
+
+    <!-- Secondary Standing Figure Left-Center with Fluttering Cloak -->
+    <g transform="translate(465, 398)" fill="#0f0b08">
+      <!-- Fluttering Scarf -->
+      <path d="M28 52 Q-25 46 -95 72 Q-55 78 24 64 Z" fill="#1c150f"/>
+      <path d="M24 62 Q-18 68 -72 86 Q-32 86 24 72 Z" fill="#140f0b"/>
+      <!-- Figure Head & Coat -->
+      <circle cx="40" cy="24" r="14"/>
+      <path d="M22 44 Q40 36 58 46 L68 180 L14 180 Z"/>
+    </g>
+
+    <!-- Main Towering Protagonist Silhouette (Paul Atreides facing left) -->
+    <g transform="translate(500, 12)">
+      <!-- Head Profile Facing Left -->
+      <path d="M242 22 C246 8 272 2 292 14 C308 24 312 46 306 66 L312 92 L262 96 L256 76 C244 74 236 66 238 56 C234 52 232 46 236 42 C233 36 237 28 242 22 Z" fill="#1c120a"/>
+      <!-- Profile Cheek Golden Highlight -->
+      <path d="M242 26 C238 34 236 46 240 56 C244 66 250 72 258 76 L262 34 Z" fill="#4d3520" opacity="0.7"/>
+      <!-- Dramatic Cloak Collar & Draped Shawl -->
+      <path d="M248 86 Q290 66 350 96 C378 122 390 190 384 285 L370 430 C300 470 210 530 140 585 L0 610 L130 510 C190 420 205 245 204 148 C204 114 222 96 248 86 Z" fill="url(#robe_grad)"/>
+      <!-- Stillsuit Torso & Stance Legs -->
+      <path d="M372 195 L398 295 L388 335 L356 260 Z" fill="#140d08"/>
+      <!-- Signature Blue Stillsuit Cuff on Arm -->
+      <path d="M366 244 L390 242 L396 270 L371 273 Z" fill="#2563eb"/>
+      <path d="M366 244 L390 242 L396 270 L371 273 Z" fill="#60a5fa" opacity="0.25"/>
+      <!-- Legs Striding -->
+      <path d="M264 410 L214 630 L274 630 L315 470 Z" fill="#090604"/>
+      <path d="M332 400 L424 630 L372 630 L306 475 Z" fill="#070503"/>
+      <!-- Blade Scabbard Angle Down Right -->
+      <rect x="372" y="425" width="7" height="120" rx="2" transform="rotate(-12 372 425)" fill="#0d0907"/>
+    </g>
+
+    <!-- Apply Left & Bottom Cinematic Dark Vignettes -->
+    <rect width="1280" height="670" fill="url(#vignette_left)"/>
+    <rect width="1280" height="670" fill="url(#vignette_bottom)"/>
+  </g>
+
+  <!-- ================= TOP NAVIGATION BAR ================= -->
+  <g>
+    <!-- Brand Wordmark Left -->
+    <text x="140" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Impact, sans-serif" font-size="25" font-weight="900" fill="#dc2626" letter-spacing="-0.5">
+      ONEFLIX
+    </text>
+
+    <!-- Center Pill Navigation -->
+    <g transform="translate(374, 21)">
+      <rect x="0" y="0" width="68" height="30" rx="15" fill="rgba(185, 28, 28, 0.34)" stroke="rgba(239, 68, 68, 0.32)" stroke-width="1"/>
+      <text x="34" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#ef4444" text-anchor="middle">Home</text>
+
+      <text x="116" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="#d4d4d8" text-anchor="middle">Movies</text>
+      <text x="206" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="#d4d4d8" text-anchor="middle">TV Shows</text>
+      <text x="298" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="#d4d4d8" text-anchor="middle">Sports</text>
+      <text x="394" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="#d4d4d8" text-anchor="middle">Categories</text>
+      <text x="488" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="400" fill="#d4d4d8" text-anchor="middle">My List</text>
+    </g>
+
+    <!-- Right Action Circular Buttons -->
+    <g transform="translate(1054, 19)">
+      <!-- Search Glass Button -->
+      <circle cx="17" cy="17" r="16" fill="rgba(255,255,255,0.18)"/>
+      <circle cx="15.5" cy="15.5" r="5" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+      <line x1="19.5" y1="19.5" x2="23" y2="23" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- Blue Power/Account Badge Button -->
+      <circle cx="62" cy="17" r="16" fill="#1d4ed8"/>
+      <path d="M62 8 V16" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M56.2 11.2 A8 8 0 1 0 67.8 11.2" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- ================= LEFT HERO DUNE CONTENT ================= -->
+  <g transform="translate(42, 168)">
+    <!-- Authentic Minimalist 'D U N E' Geometric Crescent Logotype -->
+    <g stroke="#ece4d8" stroke-width="2.6" stroke-linecap="round" fill="none">
+      <!-- D (left-open semicircle curve) -->
+      <path d="M2 2 H22 A21 20 0 0 1 43 22 A21 20 0 0 1 22 42 H2"/>
+      <!-- U (upward bowl) -->
+      <path d="M104 2 V22 A20 20 0 0 0 144 22 V2"/>
+      <!-- N (downward arch) -->
+      <path d="M204 42 V22 A20 20 0 0 1 244 22 V42"/>
+      <!-- E (right-open crescent curve) -->
+      <path d="M342 2 H322 A20 20 0 0 0 302 22 A20 20 0 0 0 322 42 H342"/>
+    </g>
+
+    <!-- Dazzling Solar Lens-Flare Center Bar in 'E' -->
+    <g transform="translate(321, 22)">
+      <rect x="-72" y="-1.5" width="144" height="3" fill="url(#dune_flare_streak)"/>
+      <ellipse cx="0" cy="0" rx="28" ry="18" fill="url(#dune_flare_core)"/>
+      <ellipse cx="0" cy="0" rx="10" ry="7" fill="#ffffff"/>
+    </g>
+
+    <!-- 'PART THREE' Subtitle -->
+    <text x="172" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#d6cfc4" text-anchor="middle" letter-spacing="7.5">
+      PART THREE
+    </text>
+
+    <!-- Rating Circle + Year Row -->
+    <g transform="translate(0, 112)">
+      <circle cx="14" cy="14" r="13" fill="#080c0a" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+      <path d="M14 1 A13 13 0 1 1 2.2 19.6" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="14" y="17.5" font-family="-apple-system, sans-serif" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">7.3</text>
+      <text x="44" y="18.5" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#d4d4d8">2026</text>
+    </g>
+
+    <!-- Synopsis Paragraph -->
+    <g transform="translate(0, 178)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="400" fill="#d4d4d8">
+      <text y="0">Nearly two decades after he seized control of the Imperium, Paul Atreides is</text>
+      <text y="24">now a ruthless Emperor, and must face the consequences of his reign as</text>
+      <text y="48">old allies return, terrifying ne...</text>
+    </g>
+
+    <!-- CTA Action Buttons -->
+    <g transform="translate(0, 268)">
+      <!-- Trailer Red Button -->
+      <rect width="116" height="44" rx="8" fill="#dc2626"/>
+      <rect x="24" y="14" width="15" height="15" rx="2" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+      <line x1="28" y1="14" x2="28" y2="29" stroke="#ffffff" stroke-width="1.3"/>
+      <line x1="35" y1="14" x2="35" y2="29" stroke="#ffffff" stroke-width="1.3"/>
+      <line x1="24" y1="21.5" x2="39" y2="21.5" stroke="#ffffff" stroke-width="1.2"/>
+      <text x="50" y="27" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="600" fill="#ffffff">Trailer</text>
+
+      <!-- Info Dark Glass Button -->
+      <rect x="130" width="106" height="44" rx="8" fill="rgba(34, 34, 38, 0.88)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+      <circle cx="164" cy="22" r="8" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+      <line x1="164" y1="21.5" x2="164" y2="25.5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="164" cy="18.2" r="0.9" fill="#ffffff"/>
+      <text x="180" y="27" font-family="-apple-system, sans-serif" font-size="14.5" font-weight="500" fill="#ffffff">Info</text>
+    </g>
+  </g>
+
+  <!-- ================= BOTTOM-RIGHT THUMBNAIL CAROUSEL ================= -->
+  <g>
+    <!-- Thumb 1 (grayscale) -->
+    <rect x="974" y="596" width="42" height="54" rx="6" fill="#27272a" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <circle cx="995" cy="618" r="10" fill="#52525b"/>
+    <rect x="982" y="632" width="26" height="12" rx="2" fill="#3f3f46"/>
+
+    <!-- Thumb 2 (dark poster) -->
+    <rect x="1024" y="596" width="42" height="54" rx="6" fill="#18181b" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <ellipse cx="1045" cy="622" rx="12" ry="18" fill="#27272a"/>
+
+    <!-- Thumb 3 (ACTIVE DUNE PART THREE CARD WITH RED BORDER) -->
+    <g clip-path="url(#active_thumb_clip)">
+      <rect x="1074" y="552" width="62" height="96" fill="#fef3c7"/>
+      <!-- Glowing white desert sun top -->
+      <rect x="1074" y="552" width="62" height="56" fill="#ffffff"/>
+      <ellipse cx="1105" cy="608" rx="34" ry="20" fill="#f59e0b" opacity="0.55"/>
+      <!-- Orange desert dunes lower -->
+      <path d="M1074 624 Q1105 604 1136 624 L1136 648 L1074 648 Z" fill="#92400e"/>
+      <!-- Tiny standing figures -->
+      <path d="M1082 628 L1090 598 L1098 628 Z" fill="#1c1208"/>
+      <path d="M1118 626 L1124 602 L1130 626 Z" fill="#1c1208"/>
+      <!-- Tiny DUNE mark -->
+      <text x="1105" y="578" font-family="-apple-system, sans-serif" font-size="8" font-weight="700" fill="#d97706" text-anchor="middle" letter-spacing="3">DUNE</text>
+    </g>
+    <rect x="1074" y="552" width="62" height="96" rx="8" fill="none" stroke="#ef4444" stroke-width="2"/>
+
+    <!-- Thumb 4 (dimmed) -->
+    <rect x="1144" y="596" width="42" height="54" rx="6" fill="#1f1e1c" stroke="rgba(255,255,255,0.08)" stroke-width="1" opacity="0.65"/>
+    <circle cx="1165" cy="620" r="9" fill="#3f3b36" opacity="0.7"/>
+
+    <!-- Thumb 5 (edge faded) -->
+    <rect x="1194" y="596" width="38" height="54" rx="6" fill="#141416" opacity="0.45"/>
+  </g>
+
+  <!-- ================= BOTTOM FESTIVE CHRISTMAS BANNER ================= -->
+  <g>
+    <rect x="42" y="684" width="1196" height="116" rx="16" fill="url(#xmas_banner)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+    <g clip-path="url(#banner_clip)">
+      <!-- String Fairy Light Scallops -->
+      <path d="M42 690 Q190 738 350 692 Q500 738 660 692 Q815 738 975 692 Q1115 738 1238 692" fill="none" stroke="#1f513b" stroke-width="1.6"/>
+      <path d="M42 706 Q240 682 440 714 Q650 742 860 704 Q1050 680 1238 712" fill="none" stroke="#183f2e" stroke-width="1.2" opacity="0.7"/>
+
+      <!-- Glowing Colored Light Bulbs -->
+      <circle cx="115" cy="708" r="3.5" fill="#22c55e"/>
+      <circle cx="188" cy="716" r="3.5" fill="#facc15"/>
+      <circle cx="268" cy="708" r="3.5" fill="#ef4444"/>
+      <circle cx="348" cy="693" r="3.5" fill="#38bdf8"/>
+      <circle cx="426" cy="708" r="3.5" fill="#facc15"/>
+      <circle cx="504" cy="716" r="3.5" fill="#ef4444"/>
+      <circle cx="584" cy="708" r="3.5" fill="#22c55e"/>
+      <circle cx="660" cy="693" r="3.5" fill="#facc15"/>
+      <circle cx="740" cy="710" r="3.5" fill="#38bdf8"/>
+      <circle cx="818" cy="716" r="3.5" fill="#ef4444"/>
+      <circle cx="898" cy="708" r="3.5" fill="#22c55e"/>
+      <circle cx="976" cy="693" r="3.5" fill="#facc15"/>
+      <circle cx="1055" cy="710" r="3.5" fill="#ef4444"/>
+      <circle cx="1130" cy="714" r="3.5" fill="#38bdf8"/>
+      <circle cx="1200" cy="702" r="3.5" fill="#facc15"/>
+
+      <!-- Bottom-Left "15 days to Christmas" Pill Badge -->
+      <g transform="translate(76, 750)">
+        <rect width="166" height="30" rx="15" fill="rgba(127, 29, 29, 0.52)" stroke="rgba(248, 113, 113, 0.28)" stroke-width="1"/>
+        <!-- Tiny Pine Tree -->
+        <polygon points="20,7 14,17 26,17" fill="#22c55e"/>
+        <polygon points="20,12 13,21 27,21" fill="#16a34a"/>
+        <rect x="19" y="21" width="2" height="3" fill="#92400e"/>
+        <text x="34" y="19" font-family="-apple-system, sans-serif" font-size="12" font-weight="500" fill="#e5e7eb">
+          15 days to Christmas
+        </text>
+      </g>
+
+      <!-- White Glowing Decorative Circle Right -->
+      <circle cx="1092" cy="772" r="42" fill="#e5e7eb"/>
+    </g>
+
+    <!-- Cute Floating Red Character Mascot Pinned at Bottom Right -->
+    <g transform="translate(1214, 744)">
+      <circle cx="0" cy="2" r="24" fill="#000000" opacity="0.45"/>
+      <circle cx="0" cy="0" r="24" fill="url(#mascot_red)"/>
+      <!-- Shine highlight top-left -->
+      <ellipse cx="-8" cy="-10" rx="6" ry="3.5" transform="rotate(-25 -8 -10)" fill="#ffffff" opacity="0.35"/>
+      <!-- Two cute dark oval eyes -->
+      <rect x="-7" y="-12" width="4" height="10" rx="2" fill="#180808"/>
+      <rect x="3" y="-12" width="4" height="10" rx="2" fill="#180808"/>
+    </g>
+  </g>
+</svg>

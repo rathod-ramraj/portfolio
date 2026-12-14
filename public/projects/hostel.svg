@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hostel_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080c14"/>
+      <stop offset="50%" stop-color="#0e1726"/>
+      <stop offset="100%" stop-color="#05080f"/>
+    </linearGradient>
+    <linearGradient id="blueGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="glow_hostel" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#hostel_bg)"/>
+  <circle cx="280" cy="220" r="300" fill="#3b82f6" opacity="0.08" filter="url(#glow_hostel)"/>
+  <circle cx="1040" cy="580" r="280" fill="#6366f1" opacity="0.05" filter="url(#glow_hostel)"/>
+
+  <g transform="translate(100, 70)">
+    <rect x="0" y="8" width="1080" height="660" rx="16" fill="#000" opacity="0.6" filter="url(#glow_hostel)"/>
+    <rect x="0" y="0" width="1080" height="660" rx="16" fill="#0c121f" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+    <!-- App Header -->
+    <rect x="0" y="0" width="1080" height="56" rx="16" fill="#141c2e"/>
+    <path d="M0 40 h1080 v16 H0 z" fill="#141c2e"/>
+    <line x1="0" y1="56" x2="1080" y2="56" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+    <circle cx="32" cy="28" r="6" fill="#ff5f56"/>
+    <circle cx="52" cy="28" r="6" fill="#ffbd2e"/>
+    <circle cx="72" cy="28" r="6" fill="#27c93f"/>
+
+    <g transform="translate(110, 16)">
+      <rect width="24" height="24" rx="6" fill="#3b82f6"/>
+      <path d="M6 18 V10 L12 6 L18 10 V18 Z" stroke="#fff" stroke-width="2" fill="none"/>
+      <text x="34" y="17" font-family="-apple-system, sans-serif" font-size="16" fill="#ffffff" font-weight="700">HostelMS</text>
+      <text x="122" y="17" font-family="-apple-system, sans-serif" font-size="12" fill="#38bdf8" font-weight="600">CAMPUS ERP</text>
+    </g>
+
+    <g transform="translate(920, 16)">
+      <rect width="132" height="24" rx="12" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.35)" stroke-width="1"/>
+      <circle cx="16" cy="12" r="4" fill="#3b82f6"/>
+      <text x="74" y="16" font-family="-apple-system, sans-serif" font-size="11" fill="#93c5fd" text-anchor="middle" font-weight="600">ADMIN CONTROL</text>
+    </g>
+
+    <!-- Main Content -->
+    <g transform="translate(36, 80)">
+      <!-- Top Metrics -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="232" height="96" rx="12" fill="#131c2e" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+        <text x="20" y="32" font-family="-apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="600">TOTAL OCCUPANCY</text>
+        <text x="20" y="70" font-family="ui-monospace, monospace" font-size="30" fill="#ffffff" font-weight="800">842 / 900</text>
+        <text x="162" y="68" font-family="ui-monospace, monospace" font-size="12" fill="#10b981">93.5%</text>
+
+        <rect x="256" y="0" width="232" height="96" rx="12" fill="#131c2e" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+        <text x="276" y="32" font-family="-apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="600">ROOMS VACANT</text>
+        <text x="276" y="70" font-family="ui-monospace, monospace" font-size="30" fill="#38bdf8" font-weight="800">58 Rooms</text>
+        <text x="390" y="68" font-family="ui-monospace, monospace" font-size="12" fill="#94a3b8">Ready</text>
+
+        <rect x="512" y="0" width="232" height="96" rx="12" fill="#131c2e" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+        <text x="532" y="32" font-family="-apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="600">ACTIVE RESIDENTS</text>
+        <text x="532" y="70" font-family="ui-monospace, monospace" font-size="30" fill="#10b981" font-weight="800">1,240</text>
+        <text x="636" y="68" font-family="ui-monospace, monospace" font-size="12" fill="#10b981">Verified</text>
+
+        <rect x="768" y="0" width="240" height="96" rx="12" fill="#131c2e" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+        <text x="788" y="32" font-family="-apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="600">MAINTENANCE</text>
+        <text x="788" y="70" font-family="ui-monospace, monospace" font-size="30" fill="#facc15" font-weight="800">4 Open</text>
+        <text x="890" y="68" font-family="ui-monospace, monospace" font-size="12" fill="#94a3b8">Resolved</text>
+      </g>
+
+      <!-- Middle Grid: Room Allocation Matrix & Student Roster -->
+      <g transform="translate(0, 120)">
+        <!-- Left: Room Grid Visualizer -->
+        <g transform="translate(0, 0)">
+          <rect width="640" height="420" rx="12" fill="#131c2e" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <text x="24" y="34" font-family="-apple-system, sans-serif" font-size="14" fill="#ffffff" font-weight="700">HOSTEL BLOCK A • WING 2 FLOOR MATRIX</text>
+          <line x1="24" y1="48" x2="616" y2="48" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+          <!-- Room Grid cells -->
+          <g transform="translate(24, 70)">
+            <!-- Row 1 -->
+            <rect x="0" y="0" width="104" height="64" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+            <text x="14" y="26" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-201</text>
+            <text x="14" y="48" font-family="ui-monospace, monospace" font-size="10" fill="#10b981">● OCCUPIED</text>
+
+            <rect x="120" y="0" width="104" height="64" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+            <text x="134" y="26" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-202</text>
+            <text x="134" y="48" font-family="ui-monospace, monospace" font-size="10" fill="#10b981">● OCCUPIED</text>
+
+            <rect x="240" y="0" width="104" height="64" rx="8" fill="#101826" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="254" y="26" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-203</text>
+            <text x="254" y="48" font-family="ui-monospace, monospace" font-size="10" fill="#38bdf8">✦ VACANT</text>
+
+            <rect x="360" y="0" width="104" height="64" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+            <text x="374" y="26" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-204</text>
+            <text x="374" y="48" font-family="ui-monospace, monospace" font-size="10" fill="#10b981">● OCCUPIED</text>
+
+            <rect x="480" y="0" width="104" height="64" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="1.5"/>
+            <text x="494" y="26" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-205</text>
+            <text x="494" y="48" font-family="ui-monospace, monospace" font-size="10" fill="#facc15">▲ SERVICE</text>
+
+            <!-- Row 2 -->
+            <rect x="0" y="80" width="104" height="64" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+            <text x="14" y="106" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-206</text>
+            <text x="14" y="128" font-family="ui-monospace, monospace" font-size="10" fill="#10b981">● OCCUPIED</text>
+
+            <rect x="120" y="80" width="104" height="64" rx="8" fill="#101826" stroke="#38bdf8" stroke-width="1.5"/>
+            <text x="134" y="106" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-207</text>
+            <text x="134" y="128" font-family="ui-monospace, monospace" font-size="10" fill="#38bdf8">✦ VACANT</text>
+
+            <rect x="240" y="80" width="104" height="64" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+            <text x="254" y="106" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-208</text>
+            <text x="254" y="128" font-family="ui-monospace, monospace" font-size="10" fill="#10b981">● OCCUPIED</text>
+
+            <rect x="360" y="80" width="104" height="64" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+            <text x="374" y="106" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-209</text>
+            <text x="374" y="128" font-family="ui-monospace, monospace" font-size="10" fill="#10b981">● OCCUPIED</text>
+
+            <rect x="480" y="80" width="104" height="64" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+            <text x="494" y="106" font-family="ui-monospace, monospace" font-size="12" fill="#fff" font-weight="700">R-210</text>
+            <text x="494" y="128" font-family="ui-monospace, monospace" font-size="10" fill="#10b981">● OCCUPIED</text>
+
+            <!-- Status Key -->
+            <g transform="translate(0, 180)">
+              <text x="0" y="18" font-family="ui-monospace, monospace" font-size="11" fill="#94a3b8">
+                LEGEND:  <tspan fill="#10b981">■ Occupied (88%)</tspan>    <tspan fill="#38bdf8">■ Vacant Available (9%)</tspan>    <tspan fill="#facc15">■ Maintenance (3%)</tspan>
+              </text>
+            </g>
+          </g>
+
+          <!-- Automatic Allocator CTA -->
+          <g transform="translate(24, 330)">
+            <rect width="592" height="56" rx="8" fill="#1a253c" stroke="rgba(59,130,246,0.3)" stroke-width="1"/>
+            <text x="20" y="34" font-family="-apple-system, sans-serif" font-size="13" fill="#ffffff" font-weight="600">
+              ⚡ Automated Roll-Call &amp; Dynamic Allocation Engine
+            </text>
+            <rect x="440" y="12" width="134" height="32" rx="6" fill="#3b82f6"/>
+            <text x="507" y="32" font-family="-apple-system, sans-serif" font-size="11" fill="#ffffff" font-weight="700" text-anchor="middle">RUN AUTO-ALLOCATE</text>
+          </g>
+        </g>
+
+        <!-- Right: Student Registry & Auth -->
+        <g transform="translate(664, 0)">
+          <rect width="344" height="420" rx="12" fill="#131c2e" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <text x="20" y="34" font-family="-apple-system, sans-serif" font-size="14" fill="#ffffff" font-weight="700">STUDENT RECORD REGISTRY</text>
+          <line x1="20" y1="48" x2="324" y2="48" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+          <!-- Student Row 1 -->
+          <g transform="translate(18, 64)">
+            <rect width="308" height="60" rx="6" fill="#182338"/>
+            <circle cx="28" cy="30" r="14" fill="#3b82f6"/>
+            <text x="28" y="34" font-family="-apple-system, sans-serif" font-size="11" fill="#fff" font-weight="700" text-anchor="middle">RR</text>
+            <text x="54" y="26" font-family="-apple-system, sans-serif" font-size="12" fill="#ffffff" font-weight="600">Rathod Ramraj</text>
+            <text x="54" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">B.Tech IT • Room 201</text>
+            <rect x="238" y="18" width="60" height="24" rx="4" fill="rgba(16,185,129,0.15)"/>
+            <text x="268" y="34" font-family="monospace" font-size="10" fill="#10b981" text-anchor="middle">ACTIVE</text>
+          </g>
+
+          <!-- Student Row 2 -->
+          <g transform="translate(18, 136)">
+            <rect width="308" height="60" rx="6" fill="#182338"/>
+            <circle cx="28" cy="30" r="14" fill="#6366f1"/>
+            <text x="28" y="34" font-family="-apple-system, sans-serif" font-size="11" fill="#fff" font-weight="700" text-anchor="middle">AK</text>
+            <text x="54" y="26" font-family="-apple-system, sans-serif" font-size="12" fill="#ffffff" font-weight="600">Aakash Kumar</text>
+            <text x="54" y="44" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">B.Tech CSE • Room 204</text>
+            <rect x="238" y="18" width="60" height="24" rx="4" fill="rgba(16,185,129,0.15)"/>
+            <text x="268" y="34" font-family="monospace" font-size="10" fill="#10b981" text-anchor="middle">ACTIVE</text>
+          </g>
+
+          <!-- System Stack Specs -->
+          <g transform="translate(18, 216)">
+            <rect width="308" height="180" rx="8" fill="#0f1624" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            <text x="16" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#94a3b8">TECH STACK ARCHITECTURE</text>
+            <text x="16" y="56" font-family="-apple-system, sans-serif" font-size="13" fill="#ffffff" font-weight="600">React.js &amp; Tailwind CSS Frontend</text>
+            <text x="16" y="80" font-family="-apple-system, sans-serif" font-size="13" fill="#ffffff" font-weight="600">Node.js / Express REST Backend</text>
+            <text x="16" y="104" font-family="-apple-system, sans-serif" font-size="13" fill="#ffffff" font-weight="600">MongoDB Atlas Database</text>
+            <text x="16" y="128" font-family="-apple-system, sans-serif" font-size="12" fill="#38bdf8">JWT Authentication &amp; RBAC</text>
+            <text x="16" y="152" font-family="ui-monospace, monospace" font-size="11" fill="#10b981">REST APIs with Schema Validation</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

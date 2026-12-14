@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg_roomify" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="50%" stop-color="#12151e"/>
+      <stop offset="100%" stop-color="#06070a"/>
+    </linearGradient>
+    <linearGradient id="violetGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="sofaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2d3748"/>
+      <stop offset="100%" stop-color="#1a202c"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e2533"/>
+      <stop offset="100%" stop-color="#141923"/>
+    </linearGradient>
+    <filter id="glow_room" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="800" fill="url(#bg_roomify)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="640" cy="380" r="340" fill="#8b5cf6" opacity="0.08" filter="url(#glow_room)"/>
+  <circle cx="1000" cy="580" r="240" fill="#38bdf8" opacity="0.05" filter="url(#glow_room)"/>
+
+  <!-- Main 3D Studio Canvas Window -->
+  <g transform="translate(100, 70)">
+    <!-- Shadow & Border -->
+    <rect x="0" y="8" width="1080" height="660" rx="16" fill="#000" opacity="0.6" filter="url(#glow_room)"/>
+    <rect x="0" y="0" width="1080" height="660" rx="16" fill="#0d1117" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+    <!-- App Top Bar -->
+    <rect x="0" y="0" width="1080" height="56" rx="16" fill="#151a24"/>
+    <path d="M0 40 h1080 v16 H0 z" fill="#151a24"/>
+    <line x1="0" y1="56" x2="1080" y2="56" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+    <!-- App Brand -->
+    <g transform="translate(28, 16)">
+      <rect width="24" height="24" rx="6" fill="#8b5cf6"/>
+      <path d="M7 17 L12 7 L17 17 Z" stroke="#ffffff" stroke-width="2" fill="none"/>
+      <text x="36" y="17" font-family="-apple-system, sans-serif" font-size="16" fill="#ffffff" font-weight="700">Roomify 3D</text>
+      <text x="136" y="17" font-family="-apple-system, sans-serif" font-size="12" fill="#8b5cf6" font-weight="600">SPATIAL STUDIO</text>
+    </g>
+
+    <!-- Toolbar in Header -->
+    <g transform="translate(420, 16)">
+      <rect width="320" height="30" rx="8" fill="#1e2636"/>
+      <text x="44" y="20" font-family="-apple-system, sans-serif" font-size="12" fill="#ffffff" font-weight="600">SELECT</text>
+      <rect x="90" y="4" width="76" height="22" rx="6" fill="#8b5cf6"/>
+      <text x="128" y="19" font-family="-apple-system, sans-serif" font-size="12" fill="#ffffff" font-weight="700" text-anchor="middle">TRANSLATE</text>
+      <text x="206" y="20" font-family="-apple-system, sans-serif" font-size="12" fill="#94a3b8">ROTATE</text>
+      <text x="278" y="20" font-family="-apple-system, sans-serif" font-size="12" fill="#94a3b8">SCALE</text>
+    </g>
+
+    <!-- Camera / View mode badge -->
+    <g transform="translate(920, 16)">
+      <rect width="132" height="24" rx="12" fill="rgba(139, 92, 246, 0.15)" stroke="rgba(139, 92, 246, 0.35)" stroke-width="1"/>
+      <circle cx="16" cy="12" r="4" fill="#a855f7"/>
+      <text x="74" y="16" font-family="-apple-system, sans-serif" font-size="11" fill="#c084fc" text-anchor="middle" font-weight="600">ORBIT VIEW: 45°</text>
+    </g>
+
+    <!-- 3D Viewport Area -->
+    <g transform="translate(28, 76)">
+      <!-- Viewport Canvas -->
+      <rect width="1024" height="460" rx="12" fill="#111622" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+      <!-- Perspective Isometric Floor Grid -->
+      <g transform="translate(512, 330)">
+        <!-- Isometric Ground Plane -->
+        <polygon points="0,-180 420,40 0,260 -420,40" fill="url(#floorGrad)" stroke="#8b5cf6" stroke-opacity="0.2" stroke-width="1.5"/>
+
+        <!-- Grid Lines -->
+        <line x1="-315" y1="-15" x2="105" y2="205" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        <line x1="-210" y1="-70" x2="210" y2="150" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        <line x1="-105" y1="-125" x2="315" y2="95" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+        <line x1="315" y1="-15" x2="-105" y2="205" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        <line x1="210" y1="-70" x2="-210" y2="150" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        <line x1="105" y1="-125" x2="-315" y2="95" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+        <!-- Isometric Back Wall Left -->
+        <polygon points="-420,40 0,-180 0,-340 -420,-120" fill="#161c2b" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+        <!-- Isometric Back Wall Right -->
+        <polygon points="0,-180 420,40 420,-120 0,-340" fill="#1a2233" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+        <!-- Wall Art / Mirror on Right Wall -->
+        <polygon points="80,-140 240,-50 240,-150 80,-240" fill="#242d42" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.4"/>
+        <circle cx="160" cy="-145" r="32" fill="#ec4899" opacity="0.3"/>
+
+        <!-- 3D Modular Modern Sofa in Center -->
+        <g transform="translate(-40, 20)">
+          <!-- Base -->
+          <polygon points="-120,-30 80,70 140,40 -60,-60" fill="#2d3748" stroke="rgba(255,255,255,0.1)"/>
+          <!-- Cushions Top -->
+          <polygon points="-120,-70 80,30 140,0 -60,-100" fill="#4a5568" stroke="#8b5cf6" stroke-width="1.5"/>
+          <polygon points="-120,-70 -120,-30 80,70 80,30" fill="#374151"/>
+          <polygon points="80,30 80,70 140,40 140,0" fill="#232b38"/>
+          <!-- Backrest -->
+          <polygon points="-140,-120 -60,-160 -60,-100 -140,-60" fill="#4a5568"/>
+          <polygon points="-140,-120 60,-20 60,40 -140,-60" fill="#5a677d" stroke="rgba(255,255,255,0.15)"/>
+        </g>
+
+        <!-- Minimalist Coffee Table -->
+        <g transform="translate(100, 110)">
+          <polygon points="-40,-20 40,20 80,0 0,-40" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+          <line x1="-40" y1="-20" x2="-40" y2="10" stroke="#38bdf8" stroke-width="2"/>
+          <line x1="40" y1="20" x2="40" y2="50" stroke="#38bdf8" stroke-width="2"/>
+          <line x1="80" y1="0" x2="80" y2="30" stroke="#38bdf8" stroke-width="2"/>
+          <line x1="0" y1="-40" x2="0" y2="-10" stroke="#38bdf8" stroke-width="2"/>
+        </g>
+
+        <!-- Modern Floor Lamp -->
+        <g transform="translate(-240, -40)">
+          <line x1="0" y1="0" x2="0" y2="-180" stroke="#e8ff00" stroke-width="2"/>
+          <circle cx="0" cy="-180" r="14" fill="#e8ff00" filter="url(#glow_room)"/>
+          <ellipse cx="0" cy="0" rx="20" ry="10" fill="#1e293b" stroke="#e8ff00" stroke-width="1"/>
+        </g>
+
+        <!-- Dimension Marker Overlay -->
+        <g transform="translate(0, 190)">
+          <line x1="-180" y1="-90" x2="180" y2="90" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="6 4"/>
+          <rect x="-44" y="-12" width="88" height="24" rx="6" fill="#151b28" stroke="#8b5cf6" stroke-width="1"/>
+          <text x="0" y="4" font-family="ui-monospace, monospace" font-size="12" fill="#c084fc" text-anchor="middle" font-weight="700">6.40 m</text>
+        </g>
+      </g>
+
+      <!-- Floating 3D Inspector HUD -->
+      <g transform="translate(24, 24)">
+        <rect width="210" height="120" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+        <text x="16" y="24" font-family="-apple-system, sans-serif" font-size="11" fill="#94a3b8" font-weight="600">ENVIRONMENT</text>
+        <text x="16" y="52" font-family="-apple-system, sans-serif" font-size="14" fill="#ffffff" font-weight="700">Golden Hour • 3400K</text>
+        <text x="16" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#8b5cf6">GI Radiosity: ACTIVE</text>
+        <text x="16" y="96" font-family="ui-monospace, monospace" font-size="11" fill="#38bdf8">WebGL 2.0 / Three.js</text>
+      </g>
+    </g>
+
+    <!-- Bottom Properties Bar -->
+    <g transform="translate(28, 552)">
+      <rect width="1024" height="84" rx="12" fill="#131926" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+      <g transform="translate(24, 24)">
+        <text font-family="-apple-system, sans-serif" font-size="11" fill="#64748b" font-weight="600">FURNITURE PRESETS</text>
+        <text y="30" font-family="-apple-system, sans-serif" font-size="16" fill="#ffffff" font-weight="700">Scandinavian Modernist Collection</text>
+      </g>
+      <line x1="380" y1="16" x2="380" y2="68" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+      <g transform="translate(410, 24)">
+        <text font-family="-apple-system, sans-serif" font-size="11" fill="#64748b" font-weight="600">PHYSICS COLLISION</text>
+        <text y="30" font-family="ui-monospace, monospace" font-size="16" fill="#10b981" font-weight="700">60 FPS • Realtime BVH</text>
+      </g>
+      <line x1="680" y1="16" x2="680" y2="68" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+      <g transform="translate(710, 24)">
+        <text font-family="-apple-system, sans-serif" font-size="11" fill="#64748b" font-weight="600">AR &amp; VR READY</text>
+        <text y="30" font-family="-apple-system, sans-serif" font-size="16" fill="#c084fc" font-weight="700">WebXR / USDZ Export</text>
+      </g>
+    </g>
+  </g>
+</svg>

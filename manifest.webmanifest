@@ -1,0 +1,32 @@
+{
+  "name": "Rathod Ramraj Portfolio",
+  "short_name": "Ramraj",
+  "description": "Portfolio of Rathod Ramraj, a web designer and developer.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon-siri.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon-siri.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-siri-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-siri-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

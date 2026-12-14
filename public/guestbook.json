@@ -1,0 +1,50 @@
+[
+  {
+    "id": "seed-1",
+    "name": "Aarav Sharma",
+    "message": "Clean dark aesthetic and super smooth interactions. Loved exploring the Selected Works section!",
+    "created_at": "2026-11-28T10:15:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "name": "Riya Verma",
+    "message": "The Cmd+K command palette and 3D tilt card feel so polished. Great attention to detail!",
+    "created_at": "2026-11-19T14:40:00.000Z"
+  },
+  {
+    "id": "seed-3",
+    "name": "Karan Mehta",
+    "message": "Insane portfolio! The typography and neon yellow highlights hit differently.",
+    "created_at": "2026-11-04T09:20:00.000Z"
+  },
+  {
+    "id": "seed-4",
+    "name": "Neha Kulkarni",
+    "message": "Live Discord and Spotify integrations in the Bento section are such a nice personal touch.",
+    "created_at": "2026-10-21T17:05:00.000Z"
+  },
+  {
+    "id": "seed-5",
+    "name": "Siddharth Rao",
+    "message": "W portfolio man, really clean animations and transitions throughout every page.",
+    "created_at": "2026-10-12T12:30:00.000Z"
+  },
+  {
+    "id": "seed-6",
+    "name": "Ananya Nair",
+    "message": "Loved reading about Nezuko and EcoSangam. Inspiring builds for a student developer!",
+    "created_at": "2026-09-29T18:50:00.000Z"
+  },
+  {
+    "id": "seed-7",
+    "name": "Rohan Gupta",
+    "message": "Bookmarked your Tools page — super minimal editorial layout.",
+    "created_at": "2026-09-15T11:10:00.000Z"
+  },
+  {
+    "id": "seed-8",
+    "name": "Devika Iyer",
+    "message": "So crisp on mobile too. Keep shipping great work!",
+    "created_at": "2026-08-30T16:45:00.000Z"
+  }
+]
